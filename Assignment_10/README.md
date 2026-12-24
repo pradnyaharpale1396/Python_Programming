@@ -28,15 +28,15 @@ Output: 1 3 5 7 9
 
 # How to Run
 
-Example: python ProgramA9_1.py
+Example: python ProgramA10_1.py
 
 # Folder Structure
 
-    Assignment_9/
+    Assignment_10/
     │
-    ├── ProgramA9_1.py
-    ├── ProgramA9_2.py
-    ├── ProgramA9_3.py
-    ├── ProgramA9_4.py
-    ├── ProgramA9_5.py
+    ├── ProgramA10_1.py
+    ├── ProgramA10_2.py
+    ├── ProgramA10_3.py
+    ├── ProgramA10_4.py
+    ├── ProgramA10_5.py
     └── README.md
