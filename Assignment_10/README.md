@@ -1,42 +1,46 @@
-# Python Programming Assignment 10
+# Python Programming Assignment 9
 
-This assignment contains Python programs based on fundamental programming concepts such as functions, loops, arithmetic operations, and conditional statements.
+This assignment contains Python programs based on fundamental programming concepts such as functions, conditional statements, arithmetic operations, and logical operators.
 
-Each program demonstrates the use of functions and iterative statements to perform different numerical operations.
+Each program demonstrates the use of functions to perform different numerical operations.
 
 # Programs Included
 
-1. Write a program that accepts one number and prints its multiplication table from 1 to 10.
-Input: 4
-Output: 4 8 12 16 20 24 28 32 36 40
+1. Write a program containing one function named `Display()` that prints "Jay Ganesh" on the console.
 
-2. Write a program that accepts one number and prints the sum of the first N natural numbers.
-Input: 5
-Output: 15
+   Output: Jay Ganesh
 
-3. Write a program that accepts one number and prints its factorial.
-Input: 5
-Output: 120
+2. Write a program containing one function named `ChkGreater()` that accepts two numbers and prints the greater number.
 
-4. Write a program that accepts one number and prints all even numbers from 1 up to that number.
-Input: 10
-Output: 2 4 6 8 10
+   Input: 10 20  
+   Output: 20 is greater
 
-5. Write a program that accepts one number and prints all odd numbers from 1 up to that number.
-Input: 10
-Output: 1 3 5 7 9
+3. Write a program that accepts one number and prints the square of that number.
+
+   Input: 5  
+   Output: 25
+
+4. Write a program that accepts one number and prints the cube of that number.
+
+   Input: 5  
+   Output: 125
+
+5. Write a program that accepts one number and checks whether it is divisible by both 3 and 5.
+
+   Input: 15  
+   Output: Divisible by 3 and 5
 
 # How to Run
-Example : python ProgramA10_1.py
+
+Example: python ProgramA9_1.py
 
 # Folder Structure
 
-
-Assignment_10/
-│
-├── ProgramA10_1.py
-├── ProgramA10_2.py
-├── ProgramA10_3.py
-├── ProgramA10_4.py
-├── ProgramA10_5.py
-└── README.md
+    Assignment_9/
+    │
+    ├── ProgramA9_1.py
+    ├── ProgramA9_2.py
+    ├── ProgramA9_3.py
+    ├── ProgramA9_4.py
+    ├── ProgramA9_5.py
+    └── README.md
