@@ -50,7 +50,7 @@ Output: 5 4 3 2 1
 Example: python Program12_1.py
 
 # Folder Structure
-
+```
 Assignment_12/
 ├── Program12_1.py
 ├── Program12_2.py
@@ -58,5 +58,5 @@ Assignment_12/
 ├── Program12_4.py
 ├── Program12_5.py
 └── README.md
-
+```
 
