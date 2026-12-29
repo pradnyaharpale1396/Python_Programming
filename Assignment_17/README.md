@@ -1,6 +1,6 @@
 # Python Programming Assignment 17
 
-This assignment contains 17 Python programs based on modules, functions, conditional statements, loops, number operations, and pattern printing.
+This assignment contains 10 Python programs based on modules, functions, conditional statements, loops, number operations, and pattern printing.
 
 # List of Programs
 
