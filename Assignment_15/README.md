@@ -43,7 +43,7 @@ This assignment contains 10 Python programs that use lambda functions with `map(
 4. To run another program, replace `ProgramA15_1.py` with the desired filename.
 
 # Folder Structure
-
+```
 Assignment15/
 ├── ProgramA15_1.py
 ├── ProgramA15_2.py
@@ -56,3 +56,4 @@ Assignment15/
 ├── ProgramA15_9.py
 ├── ProgramA15_10.py
 └── README.md
+```
