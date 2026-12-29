@@ -43,7 +43,7 @@ This assignment contains 10 Python programs demonstrating the use of lambda func
 4. To run another program, replace `ProgramA14_1.py` with its filename.
 
 # Folder Structure
-
+```
 Assignment14/
 ├── ProgramA14_1.py
 ├── ProgramA14_2.py
@@ -56,4 +56,5 @@ Assignment14/
 ├── ProgramA14_9.py
 ├── ProgramA14_10.py
 └── README.md
+```
 
