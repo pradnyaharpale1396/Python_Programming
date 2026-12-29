@@ -78,7 +78,7 @@ This assignment contains 10 Python programs based on basic programming concepts 
 4. To run another program, replace `ProgramA16_1.py` with the desired filename.
 
 # Folder Structure
-
+```
 Assignment16/
 ├── ProgramA16_1.py
 ├── ProgramA16_2.py
@@ -91,3 +91,4 @@ Assignment16/
 ├── ProgramA16_9.py
 ├── ProgramA16_10.py
 └── README.md
+```
