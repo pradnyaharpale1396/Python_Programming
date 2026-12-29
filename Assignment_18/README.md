@@ -29,7 +29,7 @@ This assignment contains 5 Python programs based on list operations, functions, 
 5. Enter the required input and observe the output.
 
 # Folder Structure
-
+```
 Assignment_18/
 │
 ├── ProgramA18_1.py
@@ -39,4 +39,5 @@ Assignment_18/
 ├── ProgramA18_5.py
 ├── MarvellousNum.py
 └── README.md
+```
 
