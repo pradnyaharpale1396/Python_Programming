@@ -45,7 +45,7 @@ This assignment contains 10 Python programs based on modules, functions, conditi
 4. To run another program, replace `ProgramA17_1.py` with the desired filename.
 
 # Folder Structure
-
+```
 Assignment17/
 ├── ProgramA17_1.py
 ├── ProgramA17_2.py
@@ -59,3 +59,4 @@ Assignment17/
 ├── ProgramA17_10.py
 ├── Arithmetic.py
 └── README.md
+```
